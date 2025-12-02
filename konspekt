@@ -1,0 +1,159 @@
+Hello, world!
+
+Javascript kodini ikkita joyda yozish mumkin:
+
+HTML ichida <script> tegida
+
+Yoki alohida .js faylga yozib, HTML’da ulab qo‘yish
+
+Eng oddiy JS kodi — ekranga biror narsa chiqarish:
+
+alert("Hello, world!");
+
+Code structure (Kod tuzilishi)
+
+Kod yuqoridan pastga qarab bajariladi.
+
+Yakunida ; belgisi qo‘yish tavsiya qilinadi (lekin majbur emas).
+
+Izohlar (kommentlar):
+
+// Bir qatorli izoh
+/* Ko‘p qatorli izoh */
+
+
+Kod toza ko‘rinishi uchun yangi qatordan yozib boriladi.
+
+Variables (O‘zgaruvchilar)
+
+O‘zgaruvchi degani — biror qiymatni saqlab turadigan “quti”.
+
+O‘zgaruvchi e’lon qilish:
+
+let name = "Ali";
+const age = 20;
+var test = 5; // eskirgan, ishlatish tavsiya qilinmaydi
+
+
+let — qiymati o‘zgaradigan o‘zgaruvchilar uchun
+
+const — o‘zgarmaydigan qiymatlar uchun
+
+Nomlashda faqat harf, raqam, $ yoki _ bo‘ladi.
+
+Data types (Ma’lumot turlari)
+
+JavaScript’da 8 ta asosiy tur bor:
+
+number — 5, 3.14
+
+string — "salom"
+
+boolean — true/false
+
+null — hech narsa yo‘q
+
+undefined — qiymat berilmagan
+
+object — murakkab tuzilmalar
+
+symbol
+
+bigint
+
+Eng ko‘p ishlatiladigani: number, string, boolean.
+
+Interaction: alert, prompt, confirm
+
+Foydalanuvchi bilan muloqot qilish uchun 3 ta funksiya bor:
+
+ alert(message)
+
+Faqat xabar chiqaradi.
+
+ prompt(question, default)
+
+Foydalanuvchidan qiymat oladi:
+
+let age = prompt("Yoshingiz nechida?", 18);
+
+
+Natija — har doim string bo‘ladi.
+
+ confirm(question)
+
+Ha/yo‘q tanlash:
+
+let yes = confirm("Rozimisiz?");
+
+
+Natija: true/false.
+
+Type Conversions (Turga o‘tkazish)
+String → Number:
+let n = Number("10"); // 10
+
+Number → String:
+String(5); // "5"
+
+Boolean:
+
+0, "", null, undefined, NaN → false
+
+Qolgan hamma narsa → true
+
+Avtomatik o‘tish:
+"5" * 2   // 10 (string → number)
+"5" + 2   // "52" (string qo‘shilish)
+Basic operators, maths (Matematik operatorlar)
+
+Asosiy arifmetiklar:
+
++ qo‘shish
+
+- ayirish
+
+* ko‘paytirish
+
+/ bo‘lish
+
+% qoldiq
+
+** daraja
+
+2 ** 3 // 8
+
+
+Qo‘shish operatori stringlarda qo‘shadi:
+
+"salom" + 5 → "salom5"
+
+
+O‘zgaruvchiga qiymat qo‘shib berish:
+
+let x = 5;
+x += 2; // 7
+
+Comparisons (Taqqoslash)
+
+Taqqoslash natijasi doim true/false bo‘ladi.
+
+Asosiylari:
+
+>   // katta
+<   // kichik
+>=  // katta yoki teng
+<=  // kichik yoki teng
+==  // bo‘sh tenglash (turini tekshirmaydi)
+=== // qattiq tenglik (turini ham tekshiradi)
+!=  // teng emas
+
+Muhim:
+
+"2" == 2 → true (string → number aylantiradi)
+
+"2" === 2 → false (tur i biri string, biri number)
+
+NaN hech qachon hech narsaga teng emas, hatto o‘ziga ham:
+
+NaN === NaN // false
